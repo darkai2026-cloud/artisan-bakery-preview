@@ -1,0 +1,58 @@
+[
+  {
+    "capability": "Application code and menu routes",
+    "source": "GitHub repository darkai2026-cloud/good-baker-menu",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "Both menu routes render and the routing test passes."
+  },
+  {
+    "capability": "Bundled menu records and prices",
+    "source": "src/data/menu.ts",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "All ten categories and their prices pass the imported menu-data tests."
+  },
+  {
+    "capability": "Logo and food image delivery",
+    "source": "src/assets/*.asset.json and src/assets/menu/*.asset.json",
+    "outcome": "migrate_and_improve",
+    "status": "in_progress",
+    "next_action": "Import image pointers, inspect rendered quality, and improve every food photo toward the uploaded clean cut-out reference."
+  },
+  {
+    "capability": "Database schema and remote records",
+    "source": "Inspection found no database or remote record store",
+    "outcome": "not_applicable",
+    "status": "verified_absent",
+    "next_action": "None."
+  },
+  {
+    "capability": "Authentication, roles, and memberships",
+    "source": "Inspection found no authentication or authorization code",
+    "outcome": "not_applicable",
+    "status": "verified_absent",
+    "next_action": "None."
+  },
+  {
+    "capability": "External providers, public endpoints, callbacks, webhooks, and schedules",
+    "source": "Inspection found none; the app is a static menu",
+    "outcome": "not_applicable",
+    "status": "verified_absent",
+    "next_action": "None."
+  },
+  {
+    "capability": "Secrets and cutover",
+    "source": "No environment variables or external production services detected",
+    "outcome": "not_applicable",
+    "status": "verified_absent",
+    "next_action": "None."
+  },
+  {
+    "capability": "Verification",
+    "source": "Imported preview and project tests",
+    "outcome": "verify",
+    "status": "pending",
+    "next_action": "Check build logs, run tests, exercise category navigation and both routes, and inspect desktop and mobile images."
+  }
+]
